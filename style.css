@@ -1,0 +1,21 @@
+/* Hero Section */
+.hero {
+  background: url('https://static-cse.canva.com/blob/1427864/ImagebyStanislavKondratievviaUnsplash.jpg') no-repeat center center/cover;
+  min-height: 80vh;
+}
+
+/* Features Section */
+.bg-brown {
+  background-color: #3c1e0f;
+}
+
+.feature-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.feature-box:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
